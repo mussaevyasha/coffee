@@ -1,0 +1,96 @@
+{
+  "@@locale": "ru",
+  "appTitle": "brewclub staff",
+  "loginTitle": "Вход для бариста",
+  "loginSubtitle": "Войдите, чтобы принимать заказы по подписке",
+  "phoneLabel": "Номер телефона",
+  "passwordLabel": "Пароль",
+  "loginButton": "Войти",
+  "loginFailed": "Неверный номер или пароль",
+  "fieldRequired": "Заполните поле",
+  "tabShift": "Смена",
+  "tabScan": "Скан",
+  "tabMenu": "Меню",
+  "shiftTitle": "Смена",
+  "todayCount": "Выдано сегодня",
+  "shiftEmpty": "Сегодня ещё нет выдач",
+  "shiftEmptyHint": "Отсканируйте QR-код клиента, чтобы выдать первый кофе",
+  "statusConfirmed": "Подтверждено",
+  "statusPending": "Ожидает",
+  "statusCancelled": "Отменено",
+  "statusExpired": "Истекло",
+  "scanHint": "Наведите камеру на QR-код клиента",
+  "scanProcessing": "Проверяем QR-код…",
+  "allowanceToday": "Сегодня {used} из {limit}",
+  "@allowanceToday": {
+    "placeholders": {
+      "used": {"type": "int"},
+      "limit": {"type": "int"}
+    }
+  },
+  "coffeesLeft": "Осталось {count}",
+  "@coffeesLeft": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "chooseDrink": "Выберите напиток",
+  "confirmButton": "Подтвердить",
+  "cancelButton": "Отмена",
+  "extraChargeValue": "+{amount} ₸",
+  "@extraChargeValue": {
+    "placeholders": {
+      "amount": {"type": "int"}
+    }
+  },
+  "volumeMlValue": "{volume} мл",
+  "@volumeMlValue": {
+    "placeholders": {
+      "volume": {"type": "int"}
+    }
+  },
+  "successTitle": "Кофе засчитан",
+  "scanAgain": "Сканировать ещё",
+  "errorTitle": "Не получилось",
+  "retryButton": "Повторить",
+  "closeButton": "Закрыть",
+  "errQrExpired": "QR-код истёк. Попросите клиента обновить код на экране.",
+  "errQrAlreadyUsed": "QR-код уже использован. Попросите клиента обновить код.",
+  "errNoSubscription": "У клиента нет активной подписки.",
+  "errSubscriptionExpired": "Подписка клиента истекла.",
+  "errDailyLimitReached": "Дневной лимит исчерпан: 2 кофе в день.",
+  "errNotAWorkday": "Подписка действует только в будние дни.",
+  "errNoCoffeesLeft": "В подписке не осталось кофе.",
+  "errQrInvalid": "Не удалось распознать QR-код.",
+  "errNetwork": "Нет соединения с сервером. Проверьте интернет.",
+  "errUnknown": "Что-то пошло не так. Попробуйте ещё раз.",
+  "menuTitle": "Меню",
+  "cafeSection": "Кофейня",
+  "menuSection": "Позиции меню",
+  "menuEmpty": "Меню пусто. Добавьте первую позицию.",
+  "addMenuItem": "Добавить позицию",
+  "editMenuItem": "Изменить позицию",
+  "nameRuLabel": "Название (рус)",
+  "nameKkLabel": "Название (каз)",
+  "categoryLabel": "Категория",
+  "categoryCoffee": "Кофе",
+  "categoryTea": "Чай",
+  "categoryOther": "Другое",
+  "volumeLabel": "Объём, мл",
+  "extraChargeLabel": "Доплата, ₸",
+  "saveButton": "Сохранить",
+  "deleteButton": "Удалить",
+  "deleteConfirmTitle": "Удалить позицию?",
+  "deleteConfirmBody": "«{name}» будет удалена из меню без возможности восстановления.",
+  "@deleteConfirmBody": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "languageLabel": "Язык",
+  "languageRu": "Русский",
+  "languageKk": "Қазақша",
+  "logoutButton": "Выйти",
+  "logoutConfirmTitle": "Выйти из аккаунта?",
+  "logoutConfirmBody": "Для входа снова понадобятся номер и пароль."
+}

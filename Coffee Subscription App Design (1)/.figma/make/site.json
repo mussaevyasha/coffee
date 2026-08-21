@@ -1,0 +1,10 @@
+{
+  "description": "Enjoy a coffee subscription service that allows users to redeem daily coffee from local cafes using a unique QR code, enhancing convenience and savings.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

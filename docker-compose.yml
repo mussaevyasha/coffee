@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: brewclub
+      POSTGRES_USER: brewclub
+      POSTGRES_PASSWORD: brewclub
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U brewclub -d brewclub"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    ports:
+      - "${BACKEND_PORT:-8081}:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/brewclub
+      DB_USER: brewclub
+      DB_PASSWORD: brewclub
+      APP_OTP_EXPOSE_DEV_CODE: "true"
+
+volumes:
+  pgdata:

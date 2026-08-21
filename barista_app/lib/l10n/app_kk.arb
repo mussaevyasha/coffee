@@ -1,0 +1,96 @@
+{
+  "@@locale": "kk",
+  "appTitle": "brewclub staff",
+  "loginTitle": "Бариста кірісі",
+  "loginSubtitle": "Жазылым бойынша тапсырыс қабылдау үшін кіріңіз",
+  "phoneLabel": "Телефон нөмірі",
+  "passwordLabel": "Құпиясөз",
+  "loginButton": "Кіру",
+  "loginFailed": "Нөмір немесе құпиясөз қате",
+  "fieldRequired": "Өрісті толтырыңыз",
+  "tabShift": "Ауысым",
+  "tabScan": "Скан",
+  "tabMenu": "Мәзір",
+  "shiftTitle": "Ауысым",
+  "todayCount": "Бүгін берілді",
+  "shiftEmpty": "Бүгін әзірге кофе берілген жоқ",
+  "shiftEmptyHint": "Алғашқы кофені беру үшін клиенттің QR-кодын сканерлеңіз",
+  "statusConfirmed": "Расталды",
+  "statusPending": "Күтуде",
+  "statusCancelled": "Бас тартылды",
+  "statusExpired": "Мерзімі өтті",
+  "scanHint": "Камераны клиенттің QR-кодына бағыттаңыз",
+  "scanProcessing": "QR-код тексерілуде…",
+  "allowanceToday": "Бүгін {used} / {limit}",
+  "@allowanceToday": {
+    "placeholders": {
+      "used": {"type": "int"},
+      "limit": {"type": "int"}
+    }
+  },
+  "coffeesLeft": "Қалғаны: {count}",
+  "@coffeesLeft": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "chooseDrink": "Сусынды таңдаңыз",
+  "confirmButton": "Растау",
+  "cancelButton": "Бас тарту",
+  "extraChargeValue": "+{amount} ₸",
+  "@extraChargeValue": {
+    "placeholders": {
+      "amount": {"type": "int"}
+    }
+  },
+  "volumeMlValue": "{volume} мл",
+  "@volumeMlValue": {
+    "placeholders": {
+      "volume": {"type": "int"}
+    }
+  },
+  "successTitle": "Кофе есептелді",
+  "scanAgain": "Тағы сканерлеу",
+  "errorTitle": "Сәтсіз аяқталды",
+  "retryButton": "Қайталау",
+  "closeButton": "Жабу",
+  "errQrExpired": "QR-код мерзімі өтті. Клиенттен экрандағы кодты жаңартуын сұраңыз.",
+  "errQrAlreadyUsed": "Бұл QR-код бұрын қолданылған. Клиенттен кодты жаңартуын сұраңыз.",
+  "errNoSubscription": "Клиенттің белсенді жазылымы жоқ.",
+  "errSubscriptionExpired": "Клиенттің жазылым мерзімі аяқталған.",
+  "errDailyLimitReached": "Күндік лимит таусылды: күніне 2 кофе.",
+  "errNotAWorkday": "Жазылым тек жұмыс күндері жарамды.",
+  "errNoCoffeesLeft": "Жазылымда кофе қалмаған.",
+  "errQrInvalid": "QR-кодты тану мүмкін болмады.",
+  "errNetwork": "Сервермен байланыс жоқ. Интернетті тексеріңіз.",
+  "errUnknown": "Бірдеңе дұрыс болмады. Қайталап көріңіз.",
+  "menuTitle": "Мәзір",
+  "cafeSection": "Кофехана",
+  "menuSection": "Мәзір позициялары",
+  "menuEmpty": "Мәзір бос. Алғашқы позицияны қосыңыз.",
+  "addMenuItem": "Позиция қосу",
+  "editMenuItem": "Позицияны өзгерту",
+  "nameRuLabel": "Атауы (орысша)",
+  "nameKkLabel": "Атауы (қазақша)",
+  "categoryLabel": "Санат",
+  "categoryCoffee": "Кофе",
+  "categoryTea": "Шай",
+  "categoryOther": "Басқа",
+  "volumeLabel": "Көлемі, мл",
+  "extraChargeLabel": "Қосымша ақы, ₸",
+  "saveButton": "Сақтау",
+  "deleteButton": "Жою",
+  "deleteConfirmTitle": "Позицияны жою керек пе?",
+  "deleteConfirmBody": "«{name}» мәзірден біржола жойылады.",
+  "@deleteConfirmBody": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "languageLabel": "Тіл",
+  "languageRu": "Русский",
+  "languageKk": "Қазақша",
+  "logoutButton": "Шығу",
+  "logoutConfirmTitle": "Аккаунттан шығу керек пе?",
+  "logoutConfirmBody": "Қайта кіру үшін нөмір мен құпиясөз қажет болады."
+}

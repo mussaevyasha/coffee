@@ -1,0 +1,58 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
+
+spring:
+  application:
+    name: brewclub-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/brewclub}
+    username: ${DB_USER:brewclub}
+    password: ${DB_PASSWORD:brewclub}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  messages:
+    basename: messages
+    encoding: UTF-8
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+app:
+  # Business timezone for workday / daily-limit calculations
+  timezone: Asia/Almaty
+  jwt:
+    # !!! Override BOTH secrets in production via env vars (min 32 bytes each) !!!
+    secret: ${APP_JWT_SECRET:brewclub-dev-auth-jwt-secret-change-me-in-prod-0123456789}
+    qr-secret: ${APP_JWT_QR_SECRET:brewclub-dev-qr-jwt-secret-change-me-in-prod-9876543210}
+    access-ttl-minutes: 30
+    refresh-ttl-days: 30
+    registration-ttl-minutes: 15
+    qr-ttl-seconds: 40
+  otp:
+    expose-dev-code: ${APP_OTP_EXPOSE_DEV_CODE:false}
+    ttl-seconds: 300
+    resend-cooldown-seconds: 45
+    max-attempts: 5
+  whatsapp:
+    # "logging" (default, dev) or "green-api"
+    provider: ${APP_WHATSAPP_PROVIDER:logging}
+    green-api:
+      id: ${APP_WHATSAPP_GREEN_API_ID:}
+      token: ${APP_WHATSAPP_GREEN_API_TOKEN:}
+  payments:
+    kaspi:
+      merchant-id: ${APP_PAYMENTS_KASPI_MERCHANT_ID:}
+      api-key: ${APP_PAYMENTS_KASPI_API_KEY:}
+
+logging:
+  level:
+    kz.brewclub: INFO
