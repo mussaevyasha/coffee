@@ -191,12 +191,18 @@ class _QrNavButtonState extends State<_QrNavButton>
     return GestureDetector(
       onTap: widget.onTap,
       behavior: HitTestBehavior.opaque,
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Transform.translate(
-            offset: const Offset(0, -18),
-            child: AnimatedBuilder(
+      // Stack with Clip.none: the 64px button visually floats above the bar
+      // without contributing its full height to layout (a Column here overflows
+      // the 68px nav slot on devices with a compact safe area).
+      child: SizedBox(
+        height: 68,
+        child: Stack(
+          clipBehavior: Clip.none,
+          alignment: Alignment.topCenter,
+          children: [
+            Positioned(
+              top: -18,
+              child: AnimatedBuilder(
               animation: _pulse,
               builder: (context, child) {
                 final pulseT = widget.active ? _pulse.value : 0.0;
@@ -221,25 +227,27 @@ class _QrNavButtonState extends State<_QrNavButton>
                   child: child,
                 );
               },
-              child: const Icon(
-                Icons.qr_code_2_rounded,
-                size: 32,
-                color: AppColors.bg,
+                child: const Icon(
+                  Icons.qr_code_2_rounded,
+                  size: 32,
+                  color: AppColors.bg,
+                ),
               ),
             ),
-          ),
-          Transform.translate(
-            offset: const Offset(0, -12),
-            child: Text(
-              widget.label,
-              style: AppText.body(
-                size: 10,
-                color: widget.active ? AppColors.amber : AppColors.borderStrong,
-                weight: FontWeight.w600,
+            Positioned(
+              bottom: 6,
+              child: Text(
+                widget.label,
+                style: AppText.body(
+                  size: 10,
+                  color:
+                      widget.active ? AppColors.amber : AppColors.borderStrong,
+                  weight: FontWeight.w600,
+                ),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
